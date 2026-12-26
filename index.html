@@ -1,35 +1,217 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ParkingWhere - Privacy Policy</title>
+  <title>파킹어디 (ParkingWhere) - 개인정보처리방침 | BLUELEMON Co., Ltd.</title>
+
+  <!-- Google Search Console 소유권 인증 시 아래 줄의 주석을 해제하고 제공받은 메타 태그로 교체하세요 -->
+  <!-- <meta name="google-site-verification" content="여기에_인증코드_입력" /> -->
+
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1e293b; max-width: 760px; margin: 40px auto; padding: 0 20px; }
-    .lang { text-align: right; font-size: 0.9rem; margin-bottom: 12px; }
-    .lang a { color: #2563eb; text-decoration: none; font-weight: 600; }
-    h1 { font-size: 1.6rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
-    h2 { font-size: 1.2rem; margin-top: 28px; color: #0f172a; }
-    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; }
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px 32px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 6px 0 12px;
+      font-size: 1.75rem;
+      line-height: 1.3;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .lang-nav a {
+      font-size: 0.875rem;
+      color: var(--accent);
+      text-decoration: none;
+      padding: 4px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #f1f5f9;
+    }
+    .lang-nav a:hover {
+      background: #e2e8f0;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 20px 0 8px;
+    }
+    p, li {
+      font-size: 0.95rem;
+      color: #334155;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    .meta-date {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .corp-info {
+      margin: 4px 0;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 24px 20px; }
+      h1 { font-size: 1.45rem; }
+    }
   </style>
 </head>
 <body>
-  <div class="lang"><a href="./kor.html">한국어 버전 &rarr;</a></div>
-  <h1>Privacy Policy for ParkingWhere</h1>
-  <p class="meta">Effective Date: December 26, 2026 | Developer: BLUELEMON Co., Ltd.</p>
+  <main class="container">
+    <header>
+      <div class="brand">BLUELEMON Co., Ltd.</div>
+      <h1>파킹어디 (ParkingWhere)</h1>
+      <p style="margin: 0; color: var(--muted);">
+        간편한 주차 위치 기록 및 홈 화면 위젯 앱 · Simple Parking Location Memo &amp; Home Screen Widget
+      </p>
+      <nav class="lang-nav" aria-label="Language navigation">
+        <a href="#privacy-ko">한국어 (Korean)</a>
+        <a href="#privacy-en">English</a>
+      </nav>
+    </header>
 
-  <h2>1. Information Collection and Use</h2>
-  <p>ParkingWhere ("the App"), provided by BLUELEMON Co., Ltd., does not collect, store, or transmit any personal information to external servers.</p>
+    <!-- 한국어 개인정보처리방침 -->
+    <section id="privacy-ko">
+      <h2>개인정보처리방침</h2>
+      <p class="meta-date">시행일자: 2026년 12월 26일</p>
+      <p>
+        주식회사 블루레몬(BLUELEMON Co., Ltd., 이하 "회사")은 모바일 애플리케이션
+        <strong>파킹어디(ParkingWhere)</strong>(이하 "앱") 이용자의 개인정보를 중요하게 생각하며,
+        관련 법령을 준수합니다.
+      </p>
 
-  <h2>2. Local Data Storage</h2>
-  <p>All parking records entered by the user (floor, zone, memo, and timestamp) are stored strictly on the user's local device and are used solely to display information within the App and its home screen widget. Uninstalling the App permanently removes all stored data.</p>
+      <h3>1. 수집하는 개인정보 항목</h3>
+      <p>
+        본 앱은 회원가입이나 로그인을 요구하지 않으며, <strong>어떠한 개인정보도 수집하거나 외부 서버로 전송하지 않습니다.</strong>
+      </p>
 
-  <h2>3. Third-Party Services</h2>
-  <p>The App does not integrate third-party advertising networks, analytics tools, or tracking SDKs, and does not share any data with third parties.</p>
+      <h3>2. 데이터 저장 방식</h3>
+      <ul>
+        <li>사용자가 입력한 주차 위치 메모(층수, 구역, 기둥 번호 등)는 오직 사용자의 기기 내부(로컬 저장소)에만 저장됩니다.</li>
+        <li>앱을 삭제하거나 기기 설정에서 앱 데이터를 초기화하면 저장된 모든 기록은 즉시 영구 삭제됩니다.</li>
+      </ul>
 
-  <h2>4. Contact Us</h2>
-  <p>If you have any questions regarding this Privacy Policy, please contact us at:<br />
-  Company: BLUELEMON Co., Ltd.<br />
-  Email: <a href="mailto:bluelemon.srv@gmail.com">bluelemon.srv@gmail.com</a></p>
+      <h3>3. 제3자 제공 및 광고</h3>
+      <p>
+        본 앱은 수집하는 개인정보가 없으므로 제3자에게 정보를 제공하지 않으며, 제3자 광고 SDK나 사용자 추적 도구를 포함하지 않습니다.
+      </p>
+
+      <h3>4. 개인정보처리방침의 변경</h3>
+      <p>
+        법령 또는 서비스 내용의 변경에 따라 본 방침이 수정될 경우, 본 페이지를 통해 공지합니다.
+      </p>
+
+      <h3>5. 문의처</h3>
+      <p>
+        앱 이용 및 개인정보 관련 문의는 아래 공식 이메일로 연락해 주시기 바랍니다.<br />
+        이메일: <a href="mailto:bluelemon.srv@gmail.com">bluelemon.srv@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- English Privacy Policy -->
+    <section id="privacy-en" lang="en">
+      <h2>Privacy Policy</h2>
+      <p class="meta-date">Effective Date: December 26, 2026</p>
+      <p>
+        <strong>BLUELEMON Co., Ltd.</strong> ("Company", "we", "our") respects your privacy.
+        This Privacy Policy explains how the mobile application <strong>ParkingWhere (파킹어디)</strong> ("App") handles user data.
+      </p>
+
+      <h3>1. Information We Collect</h3>
+      <p>
+        ParkingWhere does not require account registration or login, and <strong>we do not collect, store, or transmit any personal information to external servers.</strong>
+      </p>
+
+      <h3>2. Local Data Storage</h3>
+      <ul>
+        <li>All parking memos (such as floor, zone, or pillar number) entered by the user are stored strictly locally on the user's device.</li>
+        <li>Uninstalling the App or clearing its application data in device settings permanently deletes all stored records.</li>
+      </ul>
+
+      <h3>3. Third-Party Sharing &amp; Advertising</h3>
+      <p>
+        Because we do not collect any personal data, we do not share user data with third parties. The App does not include third-party advertising SDKs or user tracking analytics.
+      </p>
+
+      <h3>4. Changes to This Policy</h3>
+      <p>
+        If this Privacy Policy is updated due to legal or service changes, the revised version will be posted on this page.
+      </p>
+
+      <h3>5. Contact Us</h3>
+      <p>
+        If you have any questions regarding the App or this Privacy Policy, please contact us at:<br />
+        Email: <a href="mailto:bluelemon.srv@gmail.com">bluelemon.srv@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <div class="corp-info"><strong>주식회사 블루레몬 (BLUELEMON Co., Ltd.)</strong></div>
+      <div class="corp-info">Official Contact: <a href="mailto:bluelemon.srv@gmail.com">bluelemon.srv@gmail.com</a></div>
+      <div class="corp-info">&copy; 2026 BLUELEMON Co., Ltd. All rights reserved.</div>
+    </footer>
+  </main>
 </body>
 </html>
